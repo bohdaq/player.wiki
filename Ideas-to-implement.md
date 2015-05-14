@@ -1,4 +1,4 @@
--- Random song
+-- Random song<br/>
 -- Playlists
 -- highlight the played song
 -- do not play the same song again
